@@ -1,0 +1,195 @@
+
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.top-black-bar-tiny {
+    background-color: black;
+    color: #999;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    text-align: center;
+    padding: 8px;
+}
+
+.top-menu-bar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: 'Times New Roman', serif;
+}
+
+.menu-links {
+    display: flex;
+    gap: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+
+.menu-links a {
+    text-decoration: none;
+    color: black;
+}
+.menu-links a:hover {
+    color: #cca360;
+}
+
+.header-right-side-icons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.black-button-small {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+
+.shop-big-green-wrapper {
+    background-color: #c4cdc0;
+    padding: 60px 100px 100px 100px;
+}
+
+.shop-header-text {
+    text-align: center;
+    margin-bottom: 60px;
+}
+.shop-small-label {
+    font-family: Arial;
+    font-size: 12px;
+    margin-bottom: 15px;
+    color: #333;
+}
+.shop-huge-title {
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #111;
+}
+.shop-gray-subtitle {
+    font-family: Arial;
+    font-size: 14px;
+    color: #555;
+}
+
+.shop-flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.shop-item-box {
+    width: 22%;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.shop-product-img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 40px;
+    margin-bottom: -20px;
+    z-index: 1;
+}
+
+.shop-white-card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px 20px 20px 20px;
+    z-index: 2;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.shop-item-name {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.shop-item-desc {
+    font-family: Arial;
+    font-size: 10px;
+    color: #777;
+    text-align: center;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.shop-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.shop-price-text {
+    font-family: Arial;
+    color: #cca360;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.shop-cart-icon {
+    color: #555;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.black-button-main {
+    background-color: black;
+    color: white;
+    padding: 15px 60px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.footer-bottom {
+    background-color: black;
+    color: white;
+    display: flex;
+    padding: 50px 100px;
+    justify-content: space-between;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+.footer-col-first { width: 200px; }
+.footer-logo { font-size: 20px; font-family: 'Times New Roman', serif; margin-bottom: 10px; }
+.footer-desc-text { color: #999; }
+.footer-list { color: #999; line-height: 2; }
+.footer-list a { color: #999; text-decoration: none; }
+.footer-list a:hover { color: white; }
+.copyright-bottom-bar {
+    background: black;
+    color: #555;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    padding: 20px 100px;
+}

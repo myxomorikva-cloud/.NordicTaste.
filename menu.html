@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Nordic Taste - Полное Меню (CSS Magic!)</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+<div class="top-black-bar-tiny">
+    Бронируйте столик на выходные заранее — количество мест ограничено
+</div>
+<div class="top-menu-bar">
+    <div class="logo-text">
+        <a href="index.html" style="text-decoration: none; color: black;">NordicTaste</a>
+    </div>
+    <div class="menu-links">
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О нас</a>
+        <a href="shop.html">Магазин</a>
+    </div>
+    <div class="header-right-side-icons">
+        <span style="font-size: 14px; cursor: pointer;">👤 🤍 🛒</span>
+        <a href="index.html#booking-section" class="black-button-small">Бронировать</a>
+    </div>
+</div>
+
+<div class="menu-header-area">
+    <div class="small-label-top">наше меню</div>
+    <div class="huge-title-center">Скандинавская кухня во всей красе</div>
+    <div class="gray-desc-center">От традиционных рецептов до современных интерпретаций - каждое блюдо рассказывает историю северной природы</div>
+</div>
+
+<div class="menu-tabs-wrapper">
+
+    <input type="radio" id="tab-zakuski" name="menu-group" class="hide-this-radio" checked>
+    <input type="radio" id="tab-osnovnie" name="menu-group" class="hide-this-radio">
+    <input type="radio" id="tab-deserty" name="menu-group" class="hide-this-radio">
+    <input type="radio" id="tab-napitki" name="menu-group" class="hide-this-radio">
+
+    <div class="beige-buttons-box">
+        <label for="tab-zakuski" class="tab-label-thing">Закуски</label>
+        <label for="tab-osnovnie" class="tab-label-thing">Основные</label>
+        <label for="tab-deserty" class="tab-label-thing">Десерты</label>
+        <label for="tab-napitki" class="tab-label-thing">Напитки</label>
+    </div>
+
+    <div class="food-grid-content" id="content-zakuski">
+
+        <div class="food-item-box">
+            <img src="images/menu/menu1.png" class="food-photo-rounded" alt="Сельдь">
+            <div class="food-title-text">Смёрребрёд с сельдью</div>
+            <div class="food-desc-text">Ржаной хлеб, маринованная сельдь, лук, укроп</div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Традиционное</span> <span class="gray-pill">Популярное</span></div>
+                <div class="green-money-text">340₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu2.png" class="food-photo-rounded" alt="Гравлакс">
+            <div class="food-title-text">Гравлакс</div>
+            <div class="food-desc-text">Лосось, маринованный в соли, сахаре и укропе</div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Рыба</span></div>
+                <div class="green-money-text">850₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu3.png" class="food-photo-rounded" alt="Скопнен">
+            <div class="food-title-text">Скопнен</div>
+            <div class="food-desc-text">Копчёная оленина тонкой нарезки</div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Популярное</span></div>
+                <div class="green-money-text">1100₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu4.png" class="food-photo-rounded" alt="Паштет">
+            <div class="food-title-text">Рыбный паштет с ржаным хлебом</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Традиционное</span></div>
+                <div class="green-money-text">290₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu5.png" class="food-photo-rounded" alt="Грибы">
+            <div class="food-title-text">Маринованные грибы по-норвежски</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Лёгкое</span></div>
+                <div class="green-money-text">290₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu6.png" class="food-photo-rounded" alt="Сыр">
+            <div class="food-title-text">Сыр с тмином и клюквенным соусом</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Премиум</span></div>
+                <div class="green-money-text">590₽</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="food-grid-content" id="content-osnovnie">
+        <div class="food-item-box">
+            <img src="images/menu/menu7.png" class="food-photo-rounded" alt="Кёттбуллар">
+            <div class="food-title-text">Кёттбуллар</div>
+            <div class="food-desc-text">Шведские фрикадельки с брусничным джемом и сливочным соусом</div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Традиционное</span> <span class="gray-pill">Популярное</span></div>
+                <div class="green-money-text">750₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu8.png" class="food-photo-rounded" alt="Лютифиск">
+            <div class="food-title-text">Лютифиск</div>
+            <div class="food-desc-text">Треска, вымоченная в щёлочи (традиционное блюдо)</div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Рыба</span></div>
+                <div class="green-money-text">1190₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu9.png" class="food-photo-rounded" alt="Уха">
+            <div class="food-title-text">Финская уха калакейтто</div>
+            <div class="food-desc-text">Сливочный рыбный суп</div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Рыба</span> <span class="gray-pill">Сезонное</span></div>
+                <div class="green-money-text">590₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu10.png" class="food-photo-rounded" alt="Лосось">
+            <div class="food-title-text">Запечённый лосось с укропом и лимоном</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Рыба</span></div>
+                <div class="green-money-text">850₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu11.png" class="food-photo-rounded" alt="Оленина">
+            <div class="food-title-text">Оленина с картофельным пюре и ягодным соусом</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Популярное</span></div>
+                <div class="green-money-text">1100₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu12.png" class="food-photo-rounded" alt="Колбаски">
+            <div class="food-title-text">Скандинавская тушёная капуста с колбасками</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Премиум</span></div>
+                <div class="green-money-text">590₽</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="food-grid-content" id="content-deserty">
+        <div class="food-item-box">
+            <img src="images/menu/menu13.png" class="food-photo-rounded" alt="Булочки">
+            <div class="food-title-text">Канельбуллар</div>
+            <div class="food-desc-text">Булочки с корицей</div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Десерт</span> <span class="gray-pill">Выпечка</span></div>
+                <div class="green-money-text">320₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu14.png" class="food-photo-rounded" alt="Рисаламанде">
+            <div class="food-title-text">Рисаламанде</div>
+            <div class="food-desc-text">Рисовый пудинг с вишнёвым соусом</div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Популярное</span></div>
+                <div class="green-money-text">410₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu15.png" class="food-photo-rounded" alt="Торт Принцесса">
+            <div class="food-title-text">Торт «Принцесса» (Prinsesstårta)</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Сезонное</span></div>
+                <div class="green-money-text">410₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu16.png" class="food-photo-rounded" alt="Кисель">
+            <div class="food-title-text">Ягодный кисель из брусники</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Десерт</span></div>
+                <div class="green-money-text">210₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu17.png" class="food-photo-rounded" alt="Яблоки">
+            <div class="food-title-text">Печёные яблоки с мёдом и орехами</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Лёгкое</span></div>
+                <div class="green-money-text">540₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu18.png" class="food-photo-rounded" alt="Печенье">
+            <div class="food-title-text">Финские овсяные печенья</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Лёгкое</span></div>
+                <div class="green-money-text">210₽</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="food-grid-content" id="content-napitki">
+        <div class="food-item-box">
+            <img src="images/menu/menu19.png" class="food-photo-rounded" alt="Глёгг">
+            <div class="food-title-text">Глёгг</div>
+            <div class="food-desc-text">Горячее пряное вино</div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Традиционное</span> <span class="gray-pill">Популярное</span></div>
+                <div class="green-money-text">450₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu20.png" class="food-photo-rounded" alt="Аквавит">
+            <div class="food-title-text">Аквавит</div>
+            <div class="food-desc-text">Крепкий алкоголь на травах и тмине</div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Популярное</span></div>
+                <div class="green-money-text">920₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu21.png" class="food-photo-rounded" alt="Морс">
+            <div class="food-title-text">Морошковый морс</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Сезонное</span></div>
+                <div class="green-money-text">700₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu22.png" class="food-photo-rounded" alt="Чай">
+            <div class="food-title-text">Ягодный чай с черникой и шиповником</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Сладкое</span></div>
+                <div class="green-money-text">290₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu23.png" class="food-photo-rounded" alt="Сидр">
+            <div class="food-title-text">Скандинавский сидр</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Лёгкое</span></div>
+                <div class="green-money-text">430₽</div>
+            </div>
+        </div>
+
+        <div class="food-item-box">
+            <img src="images/menu/menu24.png" class="food-photo-rounded" alt="Кофе">
+            <div class="food-title-text">Кофе по-норвежски (крепкий, иногда с яйцом)</div>
+            <div class="food-desc-text"></div>
+            <div class="food-bottom-row">
+                <div class="tags-group"><span class="gray-pill">Премиум</span></div>
+                <div class="green-money-text">340₽</div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+    <div class="footer-col-first">
+        <div class="footer-logo">NordicTaste</div>
+        <div class="footer-desc-text">Скандинавская кухня, натуральные продукты и философия осознанного питания</div>
+    </div>
+
+    <div>
+        <b>Навигация</b><br><br>
+        <span class="footer-list">
+                <a href="menu.html">Меню</a><br>
+                <a href="about.html">О нас</a><br>
+                <a href="#">Блог</a><br>
+                <a href="shop.html">Магазин</a><br>
+                <a href="#">Контакты</a>
+            </span>
+    </div>
+
+    <div>
+        <b>Информация</b><br><br>
+        <span class="footer-list">
+                <a href="#">Бронирование</a><br>
+                <a href="#">Доставка</a><br>
+                <a href="#">Вакансии</a><br>
+                <a href="#">Политика конфиденциальности</a>
+            </span>
+    </div>
+
+    <div>
+        <b>Контакты</b><br><br>
+        <span class="footer-list">
+                ул. Пушкинская, 15<br>Москва, 125009<br>+7 (495) 123-45-67<br>info@nordictaste.ru
+            </span>
+    </div>
+</div>
+<div class="copyright-bottom-bar">
+    © 2026 NordicTaste. Все права защищены
+</div>
+
+</body>
+</html>
